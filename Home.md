@@ -1,19 +1,10 @@
-# ai-dicom-viewer移动端 2020/5/11
+# Dianei-Ai 2020/5/11
 
 ## 项目说明
 
 为了方便使用cornerstone库和提高不同项目项目中的cornerstone组件维护效率，由Nero封装的的公司常用cornerstone库，目前已上传至npm组件库。这篇文档主要对该组件库一些细节和使用。
 
 
-
-### 样式部分
-
-技术栈：flexable.js  + postcss
-
-vue-cli3.0+详细使用方式：https://www.jianshu.com/p/272f7228d892
-
-主要采用rem布局，UI设计是使用的iPone6的，（iphone6: 375px*667px  实际像素：750px*1334px），通过引入flexible.js改变不同尺寸html根元素的fontSize,
-为了方便计算不想手动把px转为rem，引入postcss-px2rem, 在项目中只要写px，编译会自动转化（1rem=75px），如在设计图上有一个75px的物体 即（width：75px），编译完显示（width：1rem）
 
 ### diacomView组件传值介绍
 
@@ -23,12 +14,11 @@ vue-cli3.0+详细使用方式：https://www.jianshu.com/p/272f7228d892
 |  rangeOfWWWl   |                          | Object |    no    |       ww,wl       |
 |  dicomSource   | 判断本地文件还是网上加载 | String |    no    |      'local'      |
 |     token      | token                    | String |    no    |         -         |
-|    imageId     | 每张图片拼接的url        | Array  |   true   |        []         |
-|   baseNames    | 所有影片命名             | Array  |   true   |        []         |
+|    imageId     | 每张dicom拼接的url       | Array  |   true   |        []         |
 |    fileList    | 本地文件的信息           | Array  |    no    |        []         |
-|   noduleList   | 节结的信息               | Array  |    no    |        []         |
+|   noduleList   | 结节的信息               | Array  |    no    |        []         |
 | lesionsByIndex |                          | Object |    no    |        {}         |
-|   leftMouse    | 使用的工具               | String |    no    |      'Wwwc'       |
+|   leftMouse    | 正在使用的工具           | String |    no    |      'Wwwc'       |
 |    imgSort     | 影片扫描的顺序           | String |    no    |       'top'       |
 |     tools      | 全部工具                 | Array  |    no    | [   'LengthTool'] |
 
