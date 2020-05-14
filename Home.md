@@ -14,7 +14,7 @@
 |  dicomSource   | 判断本地文件还是网上加载 | String |    no    |      'local'      |
 |     token      | token                    | String |    no    |         -         |
 |    imageId     | 每张dicom拼接的url       | Array  |   true   |        []         |
-|    fileList    | 本地文件的信息           | Array  |    no    |        []         |
+|    fileList    | 本地上传文件的信息           | Array  |    no    |        []         |
 |   noduleList   | 结节的信息               | Array  |    no    |        []         |
 | lesionsByIndex |                          | Object |    no    |        {}         |
 |   leftMouse    | 正在使用的工具           | String |    no    |      'Wwwc'       |
