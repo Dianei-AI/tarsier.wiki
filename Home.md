@@ -11,7 +11,6 @@
 |      属性      | 说明                     |  类型  | required |      默认值       |
 | :------------: | ------------------------ | :----: | :------: | :---------------: |
 | roiBorderColor |                          | String |    no    |       'red'       |
-|  rangeOfWWWl   |                          | Object |    no    |       ww,wl       |
 |  dicomSource   | 判断本地文件还是网上加载 | String |    no    |      'local'      |
 |     token      | token                    | String |    no    |         -         |
 |    imageId     | 每张dicom拼接的url       | Array  |   true   |        []         |
@@ -46,8 +45,3 @@ tools是所有的工具库，在dicomViewer中默认值为'LengthTool','MagnifyT
 |      PanTool       | 影像在canvas左右上下移动 | 移动端手指移动，PC鼠标拖动                                   | 移动端和PC |
 |      WwwcTool      |    控制窗宽和窗位的值    | 鼠标获得手机左右或者上下拖动                                 | 移动端和PC |
 
-通过调研发现移动端Hammer.js 对手势操作监控很好用，具体操作请百度。
-
-#### 开发
-
-`npm run serve`启用本地开发环境，比如启动是在 8888 端口时
