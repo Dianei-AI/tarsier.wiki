@@ -1,6 +1,6 @@
 ### DICOM Viewer Component Property Description
 
-|      属性      | 说明                     |  类型  | required |      默认值       |
+| Property Name  | 说明                      |  类型  | required |      默认值       |
 | :------------: | ------------------------ | :----: | :------: | :---------------: |
 | roiBorderColor |                          | String |    no    |       'red'       |
 |  dicomSource   | 判断本地文件还是网上加载 | String |    no    |      'local'      |
