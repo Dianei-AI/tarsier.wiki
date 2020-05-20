@@ -1,4 +1,4 @@
-### DICOM Viewer Component Properties
+### DICOM Viewer 组件属性
 
 | Name           | Description                            |  Type  | Required | Default Value     |
 | :------------: | -------------------------------------- | :----: | :------: | :---------------: |
@@ -11,22 +11,22 @@
 | lesionsByIndex |                                        | Object |    no    |        {}         |
 |   leftMouse    | current using imaging tool             | String |    no    |      'Wwwc'       |
 |    imgSort     | imaging scan order                     | String |    no    |       'top'       |
-|     tools      | pre-configured tools                   | Array  |    no    | [   'LengthTool'] |
+|     tools      | pre-configured tools                   | Array  |    no    |   ['LengthTool']  |
 
-### Cornerstone Usage
+### Cornerstone 使用说明
 
 ```
-	this.tools.forEach((val) => {
-				cornerstoneTools.addTool(cornerstoneTools[val]);
-			});
-			cornerstoneTools.setToolActive(this.leftMouse, { mouseButtonMask: 1 });
+this.tools.forEach((val) => {
+    cornerstoneTools.addTool(cornerstoneTools[val]);
+});
+cornerstoneTools.setToolActive(this.leftMouse, { mouseButtonMask: 1 });
 ```
 
-tools是所有的工具库，在dicomViewer中默认值为'LengthTool','MagnifyTool','EllipticalRoiTool','RectangleRoiTool','FreehandMouseTool','EraserTool','ZoomMouseWheelTool','PanTool','WwwcTool'。接着对要用到的工具对this.leftMouse传值，然后激活，这个工具可以使用，以下是一些常用的工具：
+属性 tools 用来配置阅片工具库，在 DicomViewer 中默认值包含有 LengthTool、MagnifyTool、EllipticalRoiTool、RectangleRoiTool、FreehandMouseTool、EraserTool、ZoomMouseWheelTool、PanTool、WwwcTool。通过对需要使用的工具进行 this.leftMouse 传值并激活就可正常使用，以下是一些常用的工具：
 
-|      工具名称      |           说明           | 操作方式                                                     | 设备       |
+|      工具名称       |           说明           | 操作方式                                                     | 设备       |
 | :----------------: | :----------------------: | ------------------------------------------------------------ | ---------- |
-| ZoomTouchPinchTool |    移动端2指缩放操作     | 两指距离变远，视图放大。两指距离变近，视图缩小。             | 移动端     |
+| ZoomTouchPinchTool |    移动端两指缩放操作     | 两指距离变远，视图放大。两指距离变近，视图缩小。             | 移动端     |
 |     LengthTool     |         测量工具         | 点击屏幕表示测量顶点，第二次点击表示测量的末端，显示长度     | 移动端和PC |
 |    MagnifyTool     |          放大镜          | 点击屏幕，类似区域放大镜效果                                 | 移动端和PC |
 | EllipticalRoiTool  |         椭圆工具         | 点击屏幕，上下左右滑动控制椭圆大小形状，二次点击时测量结束，显示椭圆面试多少mm² | 移动端和PC |
