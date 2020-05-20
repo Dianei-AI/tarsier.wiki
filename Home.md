@@ -1,10 +1,4 @@
-## 项目说明
-
-为了方便使用cornerstone库和提高不同项目项目中的cornerstone组件维护效率，由Nero封装的的公司常用cornerstone库，目前已上传至npm组件库。这篇文档主要对该组件库一些细节和使用。
-
-
-
-### DICOM Viewer 组件使用说明
+### DICOM Viewer Component Property Description
 
 |      属性      | 说明                     |  类型  | required |      默认值       |
 | :------------: | ------------------------ | :----: | :------: | :---------------: |
