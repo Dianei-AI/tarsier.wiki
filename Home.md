@@ -1,19 +1,19 @@
-### DICOM Viewer Component Property Description
+### DICOM Viewer Component Properties
 
-| Property Name  | 说明                      |  类型  | required |      默认值       |
-| :------------: | ------------------------ | :----: | :------: | :---------------: |
-| roiBorderColor |                          | String |    no    |       'red'       |
-|  dicomSource   | 判断本地文件还是网上加载 | String |    no    |      'local'      |
-|     token      | token                    | String |    no    |         -         |
-|    imageId     | 每张dicom拼接的url       | Array  |   true   |        []         |
-|    fileList    | 本地上传文件的信息           | Array  |    no    |        []         |
-|   noduleList   | 结节的信息               | Array  |    no    |        []         |
-| lesionsByIndex |                          | Object |    no    |        {}         |
-|   leftMouse    | 正在使用的工具           | String |    no    |      'Wwwc'       |
-|    imgSort     | 影片扫描的顺序           | String |    no    |       'top'       |
-|     tools      | 全部工具                 | Array  |    no    | [   'LengthTool'] |
+| Name           | Description                            |  Type  | Required | Default Value     |
+| :------------: | -------------------------------------- | :----: | :------: | :---------------: |
+|    imageId     | url address of each dcm file           | Array  |   true   |        []         |
+| roiBorderColor |                                        | String |    no    |       'red'       |
+|  dicomSource   | dcm file location                      | String |    no    |      'local'      |
+|     token      | access token for remote image fetching | String |    no    |                   |
+|    fileList    | local uploaded dcm file list           | Array  |    no    |        []         |
+|   noduleList   | detected lesion list                   | Array  |    no    |        []         |
+| lesionsByIndex |                                        | Object |    no    |        {}         |
+|   leftMouse    | current using imaging tool             | String |    no    |      'Wwwc'       |
+|    imgSort     | imaging scan order                     | String |    no    |       'top'       |
+|     tools      | pre-configured tools                   | Array  |    no    | [   'LengthTool'] |
 
-### cornerstone工具介绍
+### Cornerstone Usage
 
 ```
 	this.tools.forEach((val) => {
