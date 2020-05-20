@@ -1,17 +1,17 @@
 ### DICOM Viewer 组件属性
 
-| Name           | Description                            |  Type  | Required | Default Value     |
+| 名称           | 描述                            |  类型  | 是否必需 | 默认值     |
 | :------------: | -------------------------------------- | :----: | :------: | :---------------: |
-|    imageId     | url address of each dcm file           | Array  |   true   |        []         |
+|    imageId     | 拼接好的 DCM 文件地址           | Array  |   true   |        []         |
 | roiBorderColor |                                        | String |    no    |       'red'       |
-|  dicomSource   | dcm file location                      | String |    no    |      'local'      |
-|     token      | access token for remote image fetching | String |    no    |                   |
-|    fileList    | local uploaded dcm file list           | Array  |    no    |        []         |
-|   noduleList   | detected lesion list                   | Array  |    no    |        []         |
+|  dicomSource   | DCM 文件来源                      | String |    no    |      'local'      |
+|     token      |  | String |    no    |                   |
+|    fileList    | 本地上传 DCM 文件列表           | Array  |    no    |        []         |
+|   noduleList   | 检出结节列表                   | Array  |    no    |        []         |
 | lesionsByIndex |                                        | Object |    no    |        {}         |
-|   leftMouse    | current using imaging tool             | String |    no    |      'Wwwc'       |
-|    imgSort     | imaging scan order                     | String |    no    |       'top'       |
-|     tools      | pre-configured tools                   | Array  |    no    |   ['LengthTool']  |
+|   leftMouse    | 当前使用工具             | String |    no    |      'Wwwc'       |
+|    imgSort     | 影像扫描顺序                     | String |    no    |       'top'       |
+|     tools      | 阅片工具箱                   | Array  |    no    |   ['LengthTool']  |
 
 ### Cornerstone 使用说明
 
