@@ -33,7 +33,7 @@ cornerstoneTools.setToolActive(this.leftMouse, { mouseButtonMask: 1 });
 |  RectangleRoiTool  |      正方形测量工具      | 同上（这里是正方形）                                         | 移动端和PC |
 | FreehandMouseTool  |  手动画图形显示多少mm²   | 点击屏幕并开始拖动，自定义形状，直到闭合，显示区域大小       | 移动端和PC |
 |     EraserTool     |        橡皮檫功能        |                                                              | 移动端和PC |
-| ZoomMouseWheelTool |      Pc端的影像缩放      | Pc端按住CTRL+鼠标滚轮滑动                                    | PC         |
+| ZoomMouseWheelTool |      PC端的影像缩放      | PC端按住CTRL+鼠标滚轮滑动                                    | PC         |
 |      PanTool       | 影像在canvas左右上下移动 | 移动端手指移动，PC鼠标拖动                                   | 移动端和PC |
 |      WwwcTool      |    控制窗宽和窗位的值    | 鼠标获得手机左右或者上下拖动                                 | 移动端和PC |
 
